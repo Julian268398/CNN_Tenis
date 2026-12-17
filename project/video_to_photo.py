@@ -2,10 +2,10 @@ import os
 import cv2
 
 # Folder źródłowy z filmami
-source_dir = "C:\\Users\\julia\\Desktop\\1_DATASET_TENIS"
+source_dir = "1_DATASET_TENIS"
 
 # Folder docelowy na zdjęcia
-target_dir = "C:\\Users\\julia\\Desktop\\tenis_photos"
+target_dir = "tenis_photos"
 
 # Mapowanie nazw folderów
 folder_map = {
